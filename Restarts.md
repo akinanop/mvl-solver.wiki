@@ -5,16 +5,17 @@ Sometimes the search gets into the wrong direction, so it might be more efficien
 
 Some preliminary numbers:
 
-Queens | Backtracks (no restarts)| Time (nr) (sec)| Backtracks (w/ # restarts)| Time (wr)
+Queens | Backtracks (no restarts)| Time (nr) (sec)| Backtracks (w/ # restarts on # conflicts)| Time (wr)
 -----------|---------------|--------|---|----
 60 | - | timeout 1 hour 
+57 | - | segfault on ~1700 backtack:( | - | 299 (1 on 200) | 80 
 55| 91 | 23
 50 | 0 | 0
  40 | 73 | 3
 30 | 40 | 1
 26| 2 | 0
  25| 315 | 6
-24| 1796 | 12 | 781 (1) | 3
+24| 1796 | 12 | 781 (1 on 700) | 3
 23 | 0 | 0
 22 | 127 |1
 21 | 115 | 0
