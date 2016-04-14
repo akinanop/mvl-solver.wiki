@@ -15,7 +15,7 @@ Queens | Backtracks (no restarts)| Time (nr) (sec)| Backtracks (w/ # restarts on
 30 | 40 | 1
 26| 2 | 0
  25| 315 | 6
-24| 1796 | 12 | 781 (1 on 700) | 3
+24| 1796 | 12 | 781 (1 on 700), 497 (2 on 200) | 3
 23 | 0 | 0
 22 | 127 |1
 21 | 115 | 0
