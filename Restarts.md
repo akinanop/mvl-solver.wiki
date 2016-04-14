@@ -5,7 +5,7 @@ Sometimes the search gets into the wrong direction, so it might be more efficien
 
 Some preliminary numbers:
 
-Queens | Backtracks (no restarts)| Time (nr) (sec)| Backtracks (w/ restarts)| Time (wr)
+Queens | Backtracks (no restarts)| Time (nr) (sec)| Backtracks (w/ # restarts)| Time (wr)
 -----------|---------------|--------|---|----
 60 | - | timeout 1 hour 
 55| 91 | 23
@@ -14,7 +14,7 @@ Queens | Backtracks (no restarts)| Time (nr) (sec)| Backtracks (w/ restarts)| Ti
 30 | 40 | 1
 26| 2 | 0
  25| 315 | 6
-24| 1796 | 12 | 741 | 3
+24| 1796 | 12 | 781 (1) | 3
 23 | 0 | 0
 22 | 127 |1
 21 | 115 | 0
