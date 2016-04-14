@@ -1,0 +1,22 @@
+
+Sometimes the search gets into the wrong direction, so it might be more efficient to restart solving. This technique implemented in all SAT solvers and will be useful here as well. The reasons for its success are quite interesting from a theoretical point of view:  cf. Carla Gomes, Ryan Williams and Bart Selman: *On the connections between backdoors, restarts, and heavy-tailedness in combinatorial search*, 2003.
+
+ **nqueens**: In the n-queens problem the # of backtracks and solving times are not related to the number of clauses, which grows progressively (and quite excessively - each clause expresses two inequalities, see [Examples](https://github.com/akinanop/mvl-solver/blob/master/EXAMPLES.md)). 
+
+Some preliminary numbers:
+
+Queens | Backtracks (no restarts)| Time (nr) (sec)| Backtracks (w/ restarts)| Time (wr)
+-----------|---------------|--------|---|----
+60 | - | timeout 1 hour 
+55| 91 | 23
+50 | 0 | 0
+ 40 | 73 | 3
+30 | 40 | 1
+26| 2 | 0
+ 25| 315 | 6
+24| 1796 | 12 | 741 | 3
+23 | 0 | 0
+22 | 127 |1
+21 | 115 | 0
+ 20 | 0 | 0 
+19 | 956 | 3
