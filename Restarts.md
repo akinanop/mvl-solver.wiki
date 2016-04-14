@@ -8,7 +8,7 @@ Some preliminary numbers:
 Queens | Backtracks (no restarts)| Time (nr) (sec)| Backtracks (w/ # restarts on # conflicts)| Time (wr)
 -----------|---------------|--------|---|----
 60 | - | timeout 1 hour 
-57 | - | segfault on ~1700 backtack:( | - | 299 (1 on 200) | 80 
+57 | - | segfault on ~1700 backtack:( |  299 (1 on 200) | 80 
 55| 91 | 23
 50 | 0 | 0
  40 | 73 | 3
