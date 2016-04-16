@@ -1,6 +1,8 @@
-Features|Priority| Bugs|Priority
---------|-------|-------|--------
-add verbose mode|done (improve) |in Learning: check for unnecessary backtracks| high
-restarts| high | | check sign conversion warning| moderate
-vdls heuristic from docs| high| | |
+* verify solutions to nqueens
+* add separate functions for different # of restarts + command line option
+* add verbose mode from command line
+* check for unnecessary backtracks
+* implement vdls heuristic from docs 
+
+
 
