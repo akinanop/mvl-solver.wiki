@@ -3,7 +3,9 @@ Sometimes the search gets into the wrong direction, so it might be more efficien
 
  **nqueens**: In the n-queens problem the # of backtracks and solving times are not related to the number of clauses, which grows progressively (and quite excessively - each clause expresses two inequalities, see [Examples](https://github.com/akinanop/mvl-solver/blob/master/EXAMPLES.md)). 
 
-Some preliminary numbers:
+Some preliminary numbers, for n = 4...100 with restarts on 200:
+
+![N-queens](https://github.com/akinanop/mvl-solver/blob/master/tests/results_nqueens.jpg.png)
 
 Queens | Backtracks (no restarts)| Time (nr) (sec)| Backtracks (w/ # restarts on # conflicts)| Time (wr)
 -----------|---------------|--------|---|----
@@ -21,3 +23,4 @@ Queens | Backtracks (no restarts)| Time (nr) (sec)| Backtracks (w/ # restarts on
 21 | 115 | 0
  20 | 0 | 0 
 19 | 956 | 3
+
