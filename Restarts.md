@@ -7,6 +7,9 @@ Some preliminary numbers, for n = 4...100 with restarts on 200:
 
 ![N-queens](https://github.com/akinanop/mvl-solver/blob/master/tests/results_nqueens.jpg.png)
 
+for n=4...200 (37/100 timeouts of 1hour not represented on this graph)
+![N-queens](https://github.com/akinanop/mvl-solver/blob/master/tests/nqueens.png)
+
 Queens | Backtracks (no restarts)| Time (nr) (sec)| Backtracks (w/ # restarts on # conflicts)| Time (wr)
 -----------|---------------|--------|---|----
 60 | - | timeout 1 hour 
