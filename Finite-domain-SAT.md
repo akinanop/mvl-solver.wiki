@@ -15,6 +15,7 @@ to represent an interpretation by the set of positive literals it satisfies.
 
 To solve **the finite satisfiability problem** is to determine whether a given theory has a model. If there exists a model then the theory is satisfiable; otherwise it is unsatisfiable.
 
+
 ### Examples
  
 Take V = {A,B,C}, with dom(A) = {0, 1, 2}, dom(B) = {0, 1, 2, 3}, and
@@ -32,3 +33,5 @@ Interpretation ```{A = 0, B = 2, C = 0}``` satisfies the given theory and is the
 ``` { {A = 0},
 {A = 1, B = 2},
 {A = 2, B = 1} } ```
+
+To solve the FD SAT problem using the mvl-solver you first need to formulate it using [Extended DIMACS format](https://github.com/akinanop/mvl-solver/wiki/Extended-DIMACS-format).
