@@ -1,7 +1,8 @@
-### Restart on backtracks = 50:
+## N = 4...100
 
-![restart on 50](https://github.com/akinanop/mvl-solver/blob/master/tests/nqueens4_85R_50.png)
+![all](https://github.com/akinanop/mvl-solver/blob/master/tests/nqueens/4_100queens_backtracks.png)
+![restarts on 50 and 200](https://github.com/akinanop/mvl-solver/blob/master/tests/nqueens/4_100queens_wRestarts.png)
 
-### Restart on backtracks = 200:
+## N = 4...200
 
-![restart on 200](https://github.com/akinanop/mvl-solver/blob/master/tests/nqueens4_85R_200.png)
+![restarts on 50 and 200](https://github.com/akinanop/mvl-solver/blob/master/tests/nqueens/4_200queens_wRestarts.png)
