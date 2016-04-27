@@ -1,3 +1,5 @@
+N-queens problem can be formalized as FD SAT problem in a straightforward way: for each unsuitable choice of two queens placement add a corresponding clause, as in the pigeonhole problem.
+
 ## N = 4...100
 
 ![all](https://github.com/akinanop/mvl-solver/blob/master/tests/nqueens/4_100queens_backtracks.png)
