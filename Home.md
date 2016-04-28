@@ -1,6 +1,6 @@
 Welcome to the mvl-solver wiki!
 
-* Finite domain satisfiability problem is explained [here](https://github.com/akinanop/mvl-solver/wiki/FDSAT);
+* Finite domain satisfiability problem is explained [here](https://github.com/akinanop/mvl-solver/wiki/Finite-domain-SAT);
 * How to use this solver? Go to [readme](https://github.com/akinanop/mvl-solver/blob/master/README.md);
 * Experiments: 
  * [N-queens](https://github.com/akinanop/mvl-solver/wiki/Nqueens);
