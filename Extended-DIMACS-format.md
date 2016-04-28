@@ -25,6 +25,8 @@ There should be at most one domain life for each variable.
 
 **EXAMPLE**
 
+[Here](https://github.com/akinanop/mvl-solver/wiki/Pigeonhole) you can find the description of the pigeonhole problem.
+
 ```
 c This is a pigeonhole problem with 3 pigeons and 2 holes
 p cnf 3 5
@@ -37,3 +39,4 @@ d 3 2
 2!=1 1!=1 0
 3!=1 1!=1 0
 3!=1 2!=1 0
+
