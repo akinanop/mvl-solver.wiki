@@ -65,13 +65,5 @@ c No two queens appear on the same diagonals:
 
 ```
 
-Below are results of solving the n-queens problems using mvl-solver with different number of [restarts](https://github.com/akinanop/mvl-solver/wiki/Restarts):
+The n-queens problems illustrate the potential utility of restarts during the search of a solution. See [here](https://github.com/akinanop/mvl-solver/wiki/Restarts).
 
-## N = 4...100
-
-![all](https://github.com/akinanop/mvl-solver/blob/master/tests/nqueens/4_100queens_backtracks.png)
-![restarts on 50 and 200](https://github.com/akinanop/mvl-solver/blob/master/tests/nqueens/4_100queens_wRestarts.png)
-
-## N = 4...200
-
-![restarts on 50 and 200](https://github.com/akinanop/mvl-solver/blob/master/tests/nqueens/4_200queens_wRestarts.png)
