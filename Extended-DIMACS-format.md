@@ -23,7 +23,7 @@ There should be at most one domain life for each variable.
 
 4. Clause line: each literal is of the form ```<VarName>=<DomainValue>``` or ```<VarName>!=<DomainValue>```. Each clause ends with a 0, which is used as an end-marker, and the variables are represented by numbers from 1 to N where N is the total number of variables in the theory.
 
-**EXAMPLES**
+### Examples
 
 [Here](https://github.com/akinanop/mvl-solver/wiki/Pigeonhole) you can find the description of the pigeonhole problem and a script to automatically generate it for any *n*.
 
