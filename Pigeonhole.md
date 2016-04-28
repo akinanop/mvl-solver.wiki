@@ -1,0 +1,16 @@
+
+
+
+```
+c This is a pigeonhole problem with 3 pigeons and 2 holes
+p cnf 3 5
+d 1 2
+d 2 2
+d 3 2
+2!=0 1!=0 0 c read as: "if the pigeon 2 is in the hole 0, then the pigeon 1 is not in the hole 0"
+3!=0 1!=0 0
+3!=0 2!=0 0
+2!=1 1!=1 0
+3!=1 1!=1 0
+3!=1 2!=1 0
+```
