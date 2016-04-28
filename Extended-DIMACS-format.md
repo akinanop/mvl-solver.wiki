@@ -40,3 +40,4 @@ d 3 2
 3!=1 1!=1 0
 3!=1 2!=1 0
 
+Another example is the [n-queens puzzle](https://github.com/akinanop/mvl-solver/wiki/Nqueens).
