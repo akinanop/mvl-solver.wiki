@@ -1,6 +1,6 @@
-GT_N problems are unsatisfiable theories based on the fact that every strict partial order on a set {1, 2, ..., N} has a maximal element (recall that an element k is maximal if there is no other element j such that k < j). A GT_N problem is satisfiable iff a strict partial order on some N-element set has no maximal element. This is false, thus each GT_N problem is unsatisfiable.
+GT<sub>N</sub> problems are unsatisfiable theories based on the fact that every strict partial order on a set {1, 2, ..., N} has a maximal element (recall that an element k is maximal if there is no other element j such that k < j). A GT<sub>N</sub> problem is satisfiable iff a strict partial order on some N-element set has no maximal element. This is false, thus each GT<sub>N</sub> problem is unsatisfiable.
 
-Variables of a GT_N theory are *x*<sub>*i*, *j*</sub> such that i, j ∈ { 1, 2, ..., N } and i != j. These are
+Variables of a GT<sub>N</sub> theory are *x*<sub>*i*, *j*</sub> such that i, j ∈ { 1, 2, ..., N } and i != j. These are
 Boolean variables having domain { 0, 1 }. Thus we are encoding a Boolean logic problem as a Finite domain problem. Intuitively, *x*<sub>*i*, *j*</sub> encodes the proposition i ≺ j. 
 
 We need to encode that ≺ is a strict partial order:
@@ -9,7 +9,7 @@ We need to encode that ≺ is a strict partial order:
 
 Then we state that there is no maximal element: using the clauses { *x*<sub>*k*, *j*</sub> = 1 | k != j and j ∈ {1, ..., N} } where k ∈ {1, ..., N}. Intuitively it says that every element k has a successor.
 
-We show the GT_N=3 instance below. There are 6 Boolean variables *x*<sub>*i*, *j*</sub> such that i != j
+We show the GT<sub>N = 3</sub> instance below. There are 6 Boolean variables *x*<sub>*i*, *j*</sub> such that i != j
 and i, j ∈ {1, 2, 3}. In the clauses given below, the first three clauses ensure anti-symmetry,
 the next six ensure transitivity and the last three are successor clauses providing contradiction.
 
