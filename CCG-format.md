@@ -13,7 +13,10 @@ There are 3 possible lines in a CCG file:
 where NumVertexes is the total number of vertexes in the graph, and NumEdges is the number of
 edges in the graph.
 
-* Edge line: ```e <VertexName1> <VertexName2>``` 
+* Edge line: 
+
+```e <VertexName1> <VertexName2>``` 
+
 where VertexName1 and VertexName2 are vertexes. It means that the graph contains an edge between VertexName1 and VertexName2.
 
 ### Example
