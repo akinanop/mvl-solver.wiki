@@ -57,32 +57,6 @@ The model:
 
 ```
 
-One can find some real-world graph coloring instances in DIMACS format for graphs [here](http://mat.gsia.cmu.edu/COLOR/instances.html) (files with .col extension). We translate them into N-coloring problems in [Extended DIMACS format](https://github.com/akinanop/mvl-solver/wiki/Extended-DIMACS-format) as shown above.
+One can find some real-world graph coloring instances in [CCG format](https://github.com/akinanop/mvl-solver/wiki/CCG-format) for graphs [here](http://mat.gsia.cmu.edu/COLOR/instances.html) (files with .col extension). We translate them into N-coloring problems in [Extended DIMACS format](https://github.com/akinanop/mvl-solver/wiki/Extended-DIMACS-format) as shown above.
 
-Example of a file in in DIMACS format for graphs:
-
-```
-c SOURCE: Michael Trick (trick@cmu.edu)
-p edge 11 20
-e 1 2 c this means there is an edge between verteces 1 and 2
-e 1 4
-e 1 7
-e 1 9
-e 2 3
-e 2 6
-e 2 8
-e 3 5
-e 3 7
-e 3 10
-e 4 5
-e 4 6
-e 4 10
-e 5 8
-e 5 9
-e 6 11
-e 7 11
-e 8 11
-e 9 11
-e 10 11
-```
 
