@@ -8,7 +8,7 @@ There are 3 possible lines in a CCG file:
 
 * Problem line: This line contains information about the problem. It begins with a p. There is exactly one such line for each problem.
 
-```p cnf <NumVertexes> <NumEdges>```
+```p edge <NumVertexes> <NumEdges>```
 
 where NumVertexes is the total number of vertexes in the graph, and NumEdges is the number of
 edges in the graph.
@@ -23,7 +23,8 @@ where VertexName1 and VertexName2 are vertexes. It means that the graph contains
 This graph is represented in the CCG format in the following way:
 
 ```
-p 5 5
+c this is the graph with vertices {1,2,3,4,5} and edges {(1,2),(2,3),(2,4),(3,4),(4,5)}
+p edge 5 5
 e 1 2
 e 2 3
 e 2 4
