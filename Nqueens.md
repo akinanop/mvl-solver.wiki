@@ -1,4 +1,4 @@
-The N-queens problem is a generalization of the [8-queens puzzle](https://en.wikipedia.org/wiki/Eight_queens_puzzle). It can be formalized as a FD SAT problem in the following way: each variable corresponds to a column of the board, each domain value to a row. Then an assignment  1=0 means that there is a queen in the first column and first row. (Note that variable names start from 1 and domain elements from 0). Then for each unsuitable choice of placement of two queens (same row or same diagonal) add a corresponding clause, as in the [pigeonhole problem](https://github.com/akinanop/mvl-solver/wiki/Pigeonhole). [Here](https://github.com/akinanop/mvl-solver/blob/master/tests/Nqueens.cc) is the script to generate the N-queens problem for any *N*.
+The *N*-queens problem is a generalization of the [8-queens puzzle](https://en.wikipedia.org/wiki/Eight_queens_puzzle). It can be formalized as a FD SAT problem in the following way: each variable corresponds to a column of the board, each domain value to a row. Then an assignment  1=0 means that there is a queen in the first column and first row. (Note that variable names start from 1 and domain elements from 0). Then for each unsuitable choice of placement of two queens (same row or same diagonal) add a corresponding clause, as in the [pigeonhole problem](https://github.com/akinanop/mvl-solver/wiki/Pigeonhole). [Here](https://github.com/akinanop/mvl-solver/blob/master/tests/Nqueens.cc) is the script to generate the *N*-queens problem for any *N*.
 
 Example:
 
@@ -65,5 +65,5 @@ c No two queens appear on the same diagonals:
 
 ```
 
-The n-queens problems illustrate the potential utility of restarts during the search of a solution. See [here](https://github.com/akinanop/mvl-solver/wiki/Restarts).
+The *N*-queens problems illustrate the potential utility of restarts during the search of a solution. See [here](https://github.com/akinanop/mvl-solver/wiki/Restarts).
 
