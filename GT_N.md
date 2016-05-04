@@ -5,7 +5,7 @@ Boolean variables having domain { 0, 1 }. Thus we are encoding a Boolean logic p
 
 We need to encode that ≺ is a strict partial order:
 
-**Irreflexivity** is taken care of the fact that we only have  *x*<sub>*i*, *j*</sub> for i!=j. Clauses { *x*<sub>*i*, *j*</sub> = 0, *x*<sub>*j*, *i*</sub> = 0 }, with i, j ∈ { 1, ..., N } and i < j, ensure **anti-symmetry**, and clauses { *x*<sub>*i*, *j*</sub> = 0, *x*<sub>*j*, *k*</sub> = 0, *x*<sub>*i*, *k*</sub> = 1 }, with i, j, k ∈ { 1, ..., N } and i, j, k all distinct, ensure **transitivity**.
+**Irreflexivity** is taken care of by the fact that we only have  *x*<sub>*i*, *j*</sub> for i!=j. Clauses { *x*<sub>*i*, *j*</sub> = 0, *x*<sub>*j*, *i*</sub> = 0 }, with i, j ∈ { 1, ..., N } and i < j, ensure **anti-symmetry**, and clauses { *x*<sub>*i*, *j*</sub> = 0, *x*<sub>*j*, *k*</sub> = 0, *x*<sub>*i*, *k*</sub> = 1 }, with i, j, k ∈ { 1, ..., N } and i, j, k all distinct, ensure **transitivity**.
 
 Then we state that there is no maximal element: using the clauses { *x*<sub>*k*, *j*</sub> = 1 | k != j and j ∈ {1, ..., N} } where k ∈ {1, ..., N}. Intuitively it says that every element k has a successor.
 
