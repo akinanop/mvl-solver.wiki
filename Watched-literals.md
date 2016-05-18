@@ -1,0 +1,1 @@
+See [here](https://github.com/akinanop/mvl-solver/tree/master/literature/Watched literals.pdf) for the description of the currently implemented algorithm. More info to come!
