@@ -1,9 +1,9 @@
-N-coloring of a graph is finding a way of coloring with N colors the vertices of a graph (assigning a color to each vertex) such that no two adjacent vertices share the same color. 
+N-coloring of a graph is finding a way of coloring the vertices of a graph with N colors (assigning a color to each vertex) such that no two adjacent vertices share the same color. 
 
 
-Here is an example of encoding of a 3-coloring problem for an undirected graph G with vertices V = {1,2,3,4,5} and edges E = {(1,2),(2,3),(2,4),(3,4),(4,5)}. 
+Here is an example of encoding a 3-coloring problem for an undirected graph G with vertices `V = {1,2,3,4,5}` and edges `E = {(1,2),(2,3),(2,4),(3,4),(4,5)}`. 
 
-![](https://github.com/akinanop/mvl-solver/blob/master/tests/Graph%20Coloring/graph.png)
+![](https://github.com/akinanop/mvl-solver/blob/master/benchmarks/Graph_Coloring/graph.png)
 
 Each vertex is represented by a variable, the domain size corresponds to the number of colors (here 3). E.g., literal 1=0 means that the vertex 1 is assigned the color 0.
 
@@ -57,6 +57,6 @@ The model:
 
 ```
 
-One can find some real-world graph coloring instances in [CCG format](https://github.com/akinanop/mvl-solver/wiki/CCG-format) for graphs [here](http://mat.gsia.cmu.edu/COLOR/instances.html) (files with .col extension). We translate them into N-coloring problems in [Extended DIMACS format](https://github.com/akinanop/mvl-solver/wiki/Extended-DIMACS-format) as shown above.
+One can find some real-world graph coloring instances in [DIMACS graph format](https://github.com/akinanop/mvl-solver/wiki/CCG-format) for graphs [here](http://mat.gsia.cmu.edu/COLOR/instances.html) (files with .col extension). We translate them into N-coloring problems in [Extended DIMACS format](https://github.com/akinanop/mvl-solver/wiki/Extended-DIMACS-format) as shown above.
 
 
