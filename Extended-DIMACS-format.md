@@ -21,7 +21,7 @@ and is followed by the variable and then by the domain size.
 where VarName is the variable name, and DomainSize is the size of the domain of the variable.
 There should be at most one domain line for each variable.
 
-4. Clause line: each literal is of the form ```<VarName>=<DomainValue>``` or ```<VarName>!=<DomainValue>```. Each clause ends with a 0, which is used as an end-marker, and the variables are represented by numbers from 1 to N where N is the total number of variables in the theory.
+4. Clause line: Each literal is of the form ```<VarName>=<DomainValue>``` or ```<VarName>!=<DomainValue>```. The literals are separated by space. Each clause ends with a 0, which is used as an end-marker, and the variables are represented by numbers from 1 to N where N is the total number of variables in the theory. The range of domain values goes from 0 to `DomainSize - 1`.
 
 ### Examples
 
