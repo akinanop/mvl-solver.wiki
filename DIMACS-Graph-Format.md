@@ -1,6 +1,8 @@
-### CCG format
+The DIMACS graph format is a simple file format for storing an undirected graph. Several instances for [[graph coloring|Graph-coloring]] are available in that format.
 
-There are 3 possible lines in a CCG file:
+### DIMACS graph format
+
+There are 3 possible lines in a DIMACS graph format file:
 
 * Comment line: This line contains comments and can be ignored.
 
@@ -8,9 +10,9 @@ There are 3 possible lines in a CCG file:
 
 * Problem line: This line contains information about the problem. It begins with a p. There is exactly one such line for each problem.
 
-```p edge <NumVertexes> <NumEdges>```
+```p edge <NumVertices> <NumEdges>```
 
-where NumVertexes is the total number of vertexes in the graph, and NumEdges is the number of
+where NumVertices is the total number of vertices in the graph, and NumEdges is the number of
 edges in the graph.
 
 * Edge line: 
@@ -21,9 +23,9 @@ where VertexName1 and VertexName2 are vertexes. It means that the graph contains
 
 ### Example
 
- ![](https://github.com/akinanop/mvl-solver/blob/master/tests/Graph%20Coloring/graph.png)
+ ![](https://github.com/akinanop/mvl-solver/blob/master/benchmarks/Graph_Coloring/graph.png)
 
-This graph is represented in the CCG format in the following way:
+This graph is represented in the DIMACS graph format in the following way:
 
 ```
 c this is the graph with vertices {1,2,3,4,5} and edges {(1,2),(2,3),(2,4),(3,4),(4,5)}
