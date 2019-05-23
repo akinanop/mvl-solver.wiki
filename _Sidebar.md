@@ -2,9 +2,14 @@
 * Introduction
   * [[Finite domain SAT|Finite-domain-SAT]]
   * [[Extended DIMACS format|Extended-DIMACS-format]]
-* Algorithm
-  * [[Watched literals|Watched-literals]]
+  * [[mvl-solver]]
+  * [[Other solvers|Other-solvers]]
+* [[Algorithm]]
+  * [[Unit and conflict detection]]
+  * [[Decision heuristics]]
+  * [[Conflict handling]]
   * [[Restarts|Restarts]]
+* [[Algorithm - bitvec|Algorithm-bitvec]]
 * [[Benchmarks|Benchmarks]]
   * [[Graph coloring|Graph-coloring]]
     * [[DIMACS Graph Format|DIMACS-Graph-Format]]
