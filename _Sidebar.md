@@ -9,7 +9,7 @@
   * [[Decision heuristics]]
   * [[Conflict handling]]
   * [[Restarts|Restarts]]
-* [[Algorithm - bitvec|Algorithm-bitvec]]
+* [[Algorithm bitvec|Algorithm-bitvec]]
 * [[Benchmarks|Benchmarks]]
   * [[Graph coloring|Graph-coloring]]
     * [[DIMACS Graph Format|DIMACS-Graph-Format]]
